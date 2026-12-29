@@ -10,6 +10,8 @@ Personal, evidence-based cybersecurity lab investigations and public-source thre
 | [02 – Phishing email investigation](projects/02-phishing-email-investigation/README.md) | Simulated phishing triage, real Gmail header review, SPF/DKIM/DMARC, sender alignment, safe escalation | Completed (guided personal lab) |
 | [03 – Rogue RDP threat intelligence and incident triage](projects/03-rogue-rdp-threat-intelligence/README.md) | Public-source threat intelligence, simulated endpoint/network evidence correlation, incident classification, defensive recommendations | Completed (guided research and simulation) |
 | [04 – SIEM alert investigation: Microsoft 365 device-code phishing](projects/04-siem-device-code-phishing/README.md) | Simulated identity and mailbox log correlation, alert escalation, containment planning, SOC handover | Completed (guided research and simulation) |
+| [05 – Citrix Endpoint Management cloud breach](projects/05-citrix-endpoint-management-breach/README.md) | Real-incident desk analysis (The Hacker News, 29 Dec 2026): CVE-2026-90436 exploitation, true-positive classification, credential exposure and rotation playbook, hunt design | Completed (public-source incident analysis) |
+| [06 – Mistral AI Vibe sandbox breach](projects/06-mistral-vibe-sandbox-breach/README.md) | Real-incident desk analysis (The Hacker News, 28 Dec 2026): sandbox intrusion, code/secret exposure under uncertainty, log-retention and evidence analysis, secret-rotation hunt plan | Completed (public-source incident analysis) |
 
 ## Skills demonstrated
 
@@ -20,5 +22,8 @@ Personal, evidence-based cybersecurity lab investigations and public-source thre
 - Evidence-based incident classification, documentation and recommended escalation
 - Public-source threat research and simulated endpoint/network evidence correlation
 - Simulated SIEM identity and mailbox event correlation, containment planning and SOC handover
+- True-positive / false-positive verdicts with explicit reasoning and unknowns
+- Incident handling playbooks: triage, containment, eradication and hunt, recovery, lessons learned
+- Credential and token exposure analysis, rotation planning, and detection/false-positive tuning
 
 No raw event exports, personal identifiers, credentials, or client data are included.
