@@ -13,6 +13,8 @@ Personal, evidence-based cybersecurity lab investigations and public-source thre
 | [05 – Citrix Endpoint Management cloud breach](projects/05-citrix-endpoint-management-breach/README.md) | Real-incident desk analysis (The Hacker News, 29 Dec 2026): CVE-2026-90436 exploitation, true-positive classification, credential exposure and rotation playbook, hunt design | Completed (public-source incident analysis) |
 | [06 – Mistral AI Vibe sandbox breach](projects/06-mistral-vibe-sandbox-breach/README.md) | Real-incident desk analysis (The Hacker News, 28 Dec 2026): sandbox intrusion, code/secret exposure under uncertainty, log-retention and evidence analysis, secret-rotation hunt plan | Completed (public-source incident analysis) |
 
+| [07 – Apache Software Foundation Syncope demo breach](projects/07-apache-syncope-demo-breach/README.md) | Real-incident desk analysis (The Hacker News, 30 Dec 2026): public demo admin credentials + CVE-2026-149407 command execution, demo-isolation and credential blast-radius analysis, hunt design | Completed (public-source incident analysis) |
+
 ## Skills demonstrated
 
 - Windows Event Viewer and Security log filtering (4624 / 4625)
