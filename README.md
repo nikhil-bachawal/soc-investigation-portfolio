@@ -13,7 +13,8 @@ Personal, evidence-based cybersecurity lab investigations and public-source thre
 | [05 – Citrix Endpoint Management cloud breach](projects/05-citrix-endpoint-management-breach/README.md) | Real-incident desk analysis (The Hacker News, 29 Dec 2026): CVE-2026-90436 exploitation, true-positive classification, credential exposure and rotation playbook, hunt design | Completed (public-source incident analysis) |
 | [06 – Mistral AI Vibe sandbox breach](projects/06-mistral-vibe-sandbox-breach/README.md) | Real-incident desk analysis (The Hacker News, 28 Dec 2026): sandbox intrusion, code/secret exposure under uncertainty, log-retention and evidence analysis, secret-rotation hunt plan | Completed (public-source incident analysis) |
 | [07 – Apache Software Foundation Syncope demo breach](projects/07-apache-syncope-demo-breach/README.md) | Real-incident desk analysis (The Hacker News, 30 Dec 2026): public demo admin credentials + CVE-2026-149407 command execution, demo-isolation and credential blast-radius analysis, hunt design | Completed (public-source incident analysis) |
-| [08 – Splunk Cloud SOC lab: suspicious authentication](projects/08-splunk-authentication-investigation/README.md) | Actual synthetic log ingestion, SPL detection and saved reports, authentication timeline and scope analysis, incident triage | Completed (hands-on Splunk Cloud personal lab) |
+| [08 – Splunk Cloud SOC lab: suspicious authentication](projects/08-splunk-authentication-investigation/README.md) | Synthetic log ingestion, SPL detection and saved reports, authentication timeline and scope analysis, two-panel monitoring dashboard | Completed (hands-on Splunk Cloud personal lab) |
+| [09 – Splunk Cloud SOC lab: suspicious Office PowerShell](projects/09-splunk-powershell-endpoint-investigation/README.md) | Synthetic Sysmon-style process, network and file events; SPL parent-process detection, process identifier correlation, scope and SOC handover | Completed (guided hands-on Splunk Cloud lab) |
 
 ## Skills demonstrated
 
@@ -27,6 +28,7 @@ Personal, evidence-based cybersecurity lab investigations and public-source thre
 - True-positive / false-positive verdicts with explicit reasoning and unknowns
 - Incident handling playbooks: triage, containment, eradication and hunt, recovery, lessons learned
 - Credential and token exposure analysis, rotation planning, and detection/false-positive tuning
-- Hands-on Splunk Cloud lab: CSV ingestion, SPL search and aggregation, detection logic, saved reports, timeline and scope analysis
+- Hands-on Splunk Cloud labs: CSV ingestion, SPL search and aggregation, detection logic, saved reports, dashboard, timeline and scope analysis
+- Sysmon-style telemetry analysis: suspicious parent-child processes, process identifier correlation, network and file activity
 
 No raw event exports, personal identifiers, credentials, or client data are included.
