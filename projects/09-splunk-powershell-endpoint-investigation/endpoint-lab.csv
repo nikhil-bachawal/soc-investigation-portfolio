@@ -1,0 +1,13 @@
+timestamp,event_id,lab_host,lab_user,process_guid,image,parent_image,command_line,dest_ip,dest_port,target_filename
+2026-12-31T10:30:00Z,1,ws-finance,maya-lab,{EDU-001},WINWORD.EXE,explorer.exe,WINWORD.EXE [synthetic document],,,
+2026-12-31T10:30:07Z,1,ws-finance,maya-lab,{EDU-002},powershell.exe,WINWORD.EXE,powershell.exe -NoProfile -EncodedCommand [REDACTED_TRAINING_PAYLOAD],,,
+2026-12-31T10:30:15Z,3,ws-finance,maya-lab,{EDU-002},powershell.exe,,,198.51.100.24,443,
+2026-12-31T10:30:24Z,11,ws-finance,maya-lab,{EDU-002},powershell.exe,,,,,%TEMP%/training-update.tmp
+2026-12-31T10:30:29Z,1,ws-finance,maya-lab,{EDU-003},msedge.exe,explorer.exe,msedge.exe [synthetic browsing],,,
+2026-12-31T10:30:33Z,3,ws-finance,maya-lab,{EDU-003},msedge.exe,,,198.51.100.24,443,
+2026-12-31T10:31:00Z,1,ws-it,admin-lab,{EDU-004},powershell.exe,taskeng.exe,powershell.exe -EncodedCommand [REDACTED_TRAINING_PAYLOAD],,,
+2026-12-31T10:31:05Z,3,ws-it,admin-lab,{EDU-004},powershell.exe,,,10.77.0.5,443,
+2026-12-31T10:31:10Z,1,ws-hr,sam-lab,{EDU-005},powershell.exe,explorer.exe,powershell.exe Get-Date,,,
+2026-12-31T10:31:30Z,1,ws-it,admin-lab,{EDU-006},notepad.exe,explorer.exe,notepad.exe,,,
+2026-12-31T10:31:40Z,11,ws-it,admin-lab,{EDU-006},notepad.exe,,,,,C:/Lab/notes.txt
+2026-12-31T10:31:45Z,1,ws-finance,maya-lab,{EDU-007},explorer.exe,userinit.exe,explorer.exe,,,
