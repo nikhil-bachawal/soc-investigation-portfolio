@@ -12,8 +12,8 @@ Personal, evidence-based cybersecurity lab investigations and public-source thre
 | [04 – SIEM alert investigation: Microsoft 365 device-code phishing](projects/04-siem-device-code-phishing/README.md) | Simulated identity and mailbox log correlation, alert escalation, containment planning, SOC handover | Completed (guided research and simulation) |
 | [05 – Citrix Endpoint Management cloud breach](projects/05-citrix-endpoint-management-breach/README.md) | Real-incident desk analysis (The Hacker News, 29 Dec 2026): CVE-2026-90436 exploitation, true-positive classification, credential exposure and rotation playbook, hunt design | Completed (public-source incident analysis) |
 | [06 – Mistral AI Vibe sandbox breach](projects/06-mistral-vibe-sandbox-breach/README.md) | Real-incident desk analysis (The Hacker News, 28 Dec 2026): sandbox intrusion, code/secret exposure under uncertainty, log-retention and evidence analysis, secret-rotation hunt plan | Completed (public-source incident analysis) |
-
 | [07 – Apache Software Foundation Syncope demo breach](projects/07-apache-syncope-demo-breach/README.md) | Real-incident desk analysis (The Hacker News, 30 Dec 2026): public demo admin credentials + CVE-2026-149407 command execution, demo-isolation and credential blast-radius analysis, hunt design | Completed (public-source incident analysis) |
+| [08 – Splunk Cloud SOC lab: suspicious authentication](projects/08-splunk-authentication-investigation/README.md) | Actual synthetic log ingestion, SPL detection and saved reports, authentication timeline and scope analysis, incident triage | Completed (hands-on Splunk Cloud personal lab) |
 
 ## Skills demonstrated
 
@@ -27,5 +27,6 @@ Personal, evidence-based cybersecurity lab investigations and public-source thre
 - True-positive / false-positive verdicts with explicit reasoning and unknowns
 - Incident handling playbooks: triage, containment, eradication and hunt, recovery, lessons learned
 - Credential and token exposure analysis, rotation planning, and detection/false-positive tuning
+- Hands-on Splunk Cloud lab: CSV ingestion, SPL search and aggregation, detection logic, saved reports, timeline and scope analysis
 
 No raw event exports, personal identifiers, credentials, or client data are included.
