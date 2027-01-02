@@ -15,6 +15,7 @@ Personal, evidence-based cybersecurity lab investigations and public-source thre
 | [07 – Apache Software Foundation Syncope demo breach](projects/07-apache-syncope-demo-breach/README.md) | Real-incident desk analysis (The Hacker News, 30 Dec 2026): public demo admin credentials + CVE-2026-149407 command execution, demo-isolation and credential blast-radius analysis, hunt design | Completed (public-source incident analysis) |
 | [08 – Splunk Cloud SOC lab: suspicious authentication](projects/08-splunk-authentication-investigation/README.md) | Synthetic log ingestion, SPL detection and saved reports, authentication timeline and scope analysis, two-panel monitoring dashboard | Completed (hands-on Splunk Cloud personal lab) |
 | [09 – Splunk Cloud SOC lab: suspicious Office PowerShell](projects/09-splunk-powershell-endpoint-investigation/README.md) | Synthetic Sysmon-style process, network and file events; SPL parent-process detection, process identifier correlation, scope and SOC handover | Completed (guided hands-on Splunk Cloud lab) |
+| [10 – Foxit Admin Console cross-tenant breach](projects/10-foxit-admin-console-breach/README.md) | Real-incident desk analysis (The Hacker News, 1 Jan 2027): cross-tenant authorization flaw, exposed integration credentials, service-principal sign-in blast radius and revocation playbook | Completed (public-source incident analysis) |
 
 ## Skills demonstrated
 
